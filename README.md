@@ -1,4 +1,4 @@
-<p align="right"><strong>Español</strong> &nbsp; / &nbsp; <a href="https://github.com/Resiog/heyhop-app/blob/main/README.en.md">English</a></p>
+<p align="right"><strong>Español</strong> &nbsp; / &nbsp; <a href="https://github.com/Resiog/heyhop-app/blob/main/README.en.md">English</a> &nbsp; / &nbsp; <a href="https://github.com/Resiog/heyhop-app/blob/main/README.ja.md">日本語</a></p>
 
 [![Heyhop · De coincidir a conversar](./assets/heyhop-es.svg)](https://heyhop.app/)
 

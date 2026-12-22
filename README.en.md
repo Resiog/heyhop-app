@@ -1,4 +1,4 @@
-<p align="right"><a href="https://github.com/Resiog/heyhop-app#readme">Español</a> &nbsp; / &nbsp; <strong>English</strong></p>
+<p align="right"><a href="https://github.com/Resiog/heyhop-app#readme">Español</a> &nbsp; / &nbsp; <strong>English</strong> &nbsp; / &nbsp; <a href="https://github.com/Resiog/heyhop-app/blob/main/README.ja.md">日本語</a></p>
 
 [![Heyhop · From crossing paths to saying hi](./assets/heyhop-en.svg)](https://heyhop.app/)
 
