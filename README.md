@@ -1,43 +1,58 @@
-<p align="center">
-  <a href="https://heyhop.app/"><img src="https://play-lh.googleusercontent.com/pZJmDQEeQ8uydA1oAoXrJ0G-UueC5ezCMo5B5hoUGFTh2RA8AbZdwptzPA2qyYJC9yEmlNPldY7Jt_B5Z5vi=w240-h480-rw" width="100" alt="Icono de Heyhop" /></a>
-</p>
+<p align="right"><strong>Español</strong> &nbsp; / &nbsp; <a href="https://github.com/Resiog/heyhop-app/blob/main/README.en.md">English</a></p>
 
-<h1 align="center">Heyhop</h1>
+[![Heyhop · De coincidir a conversar](./assets/heyhop-es.svg)](https://heyhop.app/)
 
 <p align="center">
-  <strong>Conoce a las personas con las que coincides en la vida real.</strong>
+  <strong>Conoce a gente cerca de ti, descubre eventos y sigue en contacto.</strong>
 </p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.heyhop.app"><strong>Descargar en Google Play ↗</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://heyhop.app/">Visitar heyhop.app ↗</a>
+  <a href="https://heyhop.app/">heyhop.app ↗</a>
 </p>
 
 <p align="center">
-  <img width="30%" alt="Descubre eventos cerca de ti" src="https://play-lh.googleusercontent.com/LyHtSfjDBP-uomCxwiCAPhRy6nZzrcqoTV9ITWCw6-h5fbk5vF7wPNDrwxqny6KZCtK0zwr4JatzRwxz-BjQ2A=w2560-h1440-rw" />
-  &nbsp;
-  <img width="30%" alt="Conecta con quienes te cruzas" src="https://play-lh.googleusercontent.com/bLBp8rjk86z2_7H0dLp-WqiSBMvteraTtnYonKCw2dAas7_hQnBubsS5xKyoM1mhqPJG0HKSmQ9CDH6tGbXC7g=w2560-h1440-rw" />
-  &nbsp;
-  <img width="30%" alt="Sigue la conversación en el chat" src="https://play-lh.googleusercontent.com/w1NkpxwasDl0V4a42ciV0bdRIRjBcrQyZ428U1yQ95q5lrfp3OoEBPeyBA1esQLtTHyddgaOPOepK9B2XPPlkJk=w2560-h1440-rw" />
+  <img width="31%" alt="Explora eventos cercanos y únete con un código" src="https://play-lh.googleusercontent.com/LyHtSfjDBP-uomCxwiCAPhRy6nZzrcqoTV9ITWCw6-h5fbk5vF7wPNDrwxqny6KZCtK0zwr4JatzRwxz-BjQ2A=w2560-h1440-rw" />
+  <img width="31%" alt="Descubre intereses en común en una tarjeta de perfil" src="https://play-lh.googleusercontent.com/bLBp8rjk86z2_7H0dLp-WqiSBMvteraTtnYonKCw2dAas7_hQnBubsS5xKyoM1mhqPJG0HKSmQ9CDH6tGbXC7g=w2560-h1440-rw" />
+  <img width="31%" alt="Sigue la conversación en el chat" src="https://play-lh.googleusercontent.com/w1NkpxwasDl0V4a42ciV0bdRIRjBcrQyZ428U1yQ95q5lrfp3OoEBPeyBA1esQLtTHyddgaOPOepK9B2XPPlkJk=w2560-h1440-rw" />
 </p>
 
-## De una charla a una conversación
+## En tu próximo evento
 
-Acaba de terminar una ponencia que te ha encantado. En el descanso te gustaría hablar con alguien que también haya estado allí. ¿Por dónde empiezas?
+Acabas de salir de una charla que te ha encantado. Alguien del público ha hecho justo la pregunta que tenías en mente. ¿Cómo encuentras a esa persona durante el descanso?
 
-1. **Entra en el evento.** Escanea el QR o introduce el código de acceso. Puedes participar en salas, publicaciones y encuestas.
-2. **Elige cómo presentarte.** Usa tu tarjeta social o profesional y descubre qué intereses compartes con otras personas que usan Heyhop cerca de ti.
-3. **Sigue en contacto.** Si el interés es mutuo, se abre el chat. Ya tenéis algo de lo que hablar, incluso después de que termine el evento.
+1. **Únete al evento** con un QR o un código de acceso. Entra en las salas, participa en una encuesta o publica una pregunta para el resto de asistentes.
+2. **Elige cómo presentarte.** Muestra tu tarjeta social o profesional y descubre qué tienes en común con las personas que te rodean.
+3. **Rompe el hielo.** Si el interés es mutuo, se abre el chat. Ya tienes una idea para el primer mensaje.
 
-## También funciona fuera de los eventos
+> Me gustó tu pregunta sobre la demo. ¿Te apetece que la comentemos tomando un café?
 
-Puedes descubrir a otras personas con las que te cruzas y compartir publicaciones con tu comunidad. Tú decides con quién conectar y puedes ajustar cómo te descubren, bloquear perfiles o denunciarlos.
+## Más allá de los eventos
 
-**Para empezar**, activa el Bluetooth y concede los permisos de detección de proximidad. La actividad depende de las personas que usen Heyhop en tu zona.
+También puedes descubrir a otros usuarios de Heyhop con los que te cruzas, compartir publicaciones y participar en conversaciones de tu comunidad.
+
+<details>
+<summary><strong>¿Qué necesito para descubrir gente cerca?</strong></summary>
+
+Activa el Bluetooth y concede los permisos que Heyhop te pide para detectar a personas cercanas. Los perfiles que verás dependen de quién más use la app en tu zona.
+
+</details>
+
+<details>
+<summary><strong>¿Puedo elegir con quién conectar?</strong></summary>
+
+Sí. Puedes ajustar cómo te descubren, decidir qué solicitudes aceptas y bloquear o denunciar perfiles.
+
+</details>
 
 ---
 
-**Android** &nbsp; · &nbsp; Para mayores de 18 años &nbsp; · &nbsp; Español, inglés y japonés
-
-Creada por [Sergio Medina](https://github.com/Resiog) &nbsp; · &nbsp; [Web oficial](https://heyhop.app/) &nbsp; · &nbsp; [Google Play](https://play.google.com/store/apps/details?id=com.heyhop.app)
+<p align="center">
+  <strong>Android</strong> &nbsp; · &nbsp; Mayores de 18 años &nbsp; · &nbsp; Español, inglés y japonés
+</p>
+<p align="center">
+  Creada por <a href="https://github.com/Resiog">Sergio Medina</a>
+  &nbsp; · &nbsp; <a href="https://heyhop.app/privacidad">Privacidad</a>
+  &nbsp; · &nbsp; <a href="https://heyhop.app/contact">Contacto</a>
+</p>
